@@ -1,0 +1,4 @@
+Trilithon is a trademark of Weii Wang.
+
+The open-source licenses applicable to this project do not grant trademark
+rights except as expressly provided by those licenses.
