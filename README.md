@@ -1,5 +1,7 @@
 # Trilithon Magi
 
+[Discord: join the discussion](https://discord.gg/MGsmVCfWBw) | [YouTube: video demo](https://www.youtube.com/@WeiisWorkshop)
+
 Trilithon Magi is the world's smallest Raspberry Pi cluster. Despite its
 miniaturized form factor, it integrates three Raspberry Pi Compute Module nodes,
 three full-size M.2 SSD slots, and a five-port Gigabit Ethernet switch.
