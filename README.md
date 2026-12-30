@@ -43,3 +43,5 @@ six-node cluster using the world's first USB-C Ethernet Alternate Mode.
     - 2.5 Gbps trunk connection between two cluster Ethernet switches using the
       world's first USB-C Ethernet Alternate Mode
     - 45 W bidirectional power sharing between two clusters over USB-C
+
+![Trilithon Magi system diagram](./images/magi-diagram.png)
